@@ -25,6 +25,9 @@
 
 ## My rules (add 3 to 5 of your own)
 Write rules about HOW AI should work, not new features.
--
--
--
+## My rules
+1. Never modify `client-brief.md` or the existing tests in `tests.js`.
+2. Do not write any application code until `spec.md`, `plan.md`, and `tasks.md` are filled and approved.
+3. Implement only one task at a time from `tasks.md`, then stop and wait for confirmation.
+4. Keep all code simple in plain HTML, CSS, and JavaScript—do not install external libraries or frameworks.
+5. Strictly follow only rules R1 to R7 from `spec.md` and do not add extra features like login, SMS, or multi-day reset.
